@@ -1,0 +1,24 @@
+name: RealisticSizeMobs
+version: '1.0'
+main: net.oshifugo.realisticSizeMobs.RealisticSizeMobs
+api-version: '1.21'
+authors: [ OshiFugo ]
+description: Dev
+website: https://discord.gg/9EHKbdTGAR
+
+commands:
+  rsm:
+    description: RealisticSizeMobs commands
+    usage: |
+      §c/rsm reload §7- Reload configs
+      §c/rsm setsize <scale> [jump=value] [step=value] [damage=value] [health=value] §7- Set the size of the mob from the egg
+    aliases: [realisticsizemobs]
+
+permissions:
+  realisticsizemobs.reload:
+    description: Allows reloading the plugin
+    default: op
+
+  realisticsizemobs.setsize:
+    description: Allows setting mob size via spawn egg
+    default: op

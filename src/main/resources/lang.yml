@@ -1,0 +1,174 @@
+#   ██████╗ ███████╗███╗   ███╗");
+#   ██╔══██╗██╔════╝████╗ ████║");
+#   ██████╔╝███████╗██╔████╔██║");
+#   ██╔══██╗╚════██║██║╚██╔╝██║");
+#   ██║  ██║███████║██║ ╚═╝ ██║");
+#   ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝");
+# developer: OshiFugo
+# I apologize in advance if the translation is incorrect.
+
+
+ru:
+  # Сообщения плагина
+  plugin_enabled: "RealisticSizeMobs включен"
+  plugin_disabled: "RealisticSizeMobs выключен"
+  config_reloaded: "Конфиги перезагружены!"
+  mobs_loaded: "Загружено настроек для %d мобов"
+
+  # Debug сообщения
+  debug_log_init: "Система логирования инициализирована, debug режим: %s"
+  debug_log_reload: "Настройки логирования перезагружены, debug режим: %s"
+  debug_default_settings: "Загружены настройки по умолчанию: %s"
+  debug_mob_settings: "Загружены настройки для моба %s: %s"
+  debug_mob_spawn: "Спавн %s → размер=%.2f, прыжок=%.2f, шаг=%.2f, урон=%.2f, хп=%.2f"
+  debug_set_attribute: "Установлен атрибут %s для %s = %.2f"
+  debug_attribute_null: "Атрибут %s для %s равен null"
+
+  # Предупреждения и ошибки конфига
+  warning_mobs_section: "Секция 'mobs' не найдена в config.yml"
+  warning_unknown_mob: "Неизвестный тип моба в конфиге: %s"
+  warning_invalid_scale: "Некорректное значение scale для %s: %s"
+  warning_invalid_jump: "Некорректное значение jump_height для %s: %s"
+  warning_invalid_step: "Некорректное значение step_height для %s: %s"
+  warning_invalid_damage: "Некорректное значение damage для %s: %s"
+  warning_invalid_health: "Некорректное значение max_health для %s: %s"
+
+  # Ошибки атрибутов
+  error_scale: "Не удалось установить scale для %s: %s"
+  error_jump: "Не удалось установить jump_height для %s: %s"
+  error_step: "Не удалось установить step_height для %s: %s"
+  error_damage: "Не удалось установить damage для %s: %s"
+  error_health: "Не удалось установить max_health для %s: %s"
+  error_set_attribute: "Не удалось установить атрибут %s для %s: %s"
+  error_attribute_not_found: "Атрибут %s не найден в этой версии сервера"
+  error_attribute_null: "Атрибут %s для %s вернул null"
+
+  # Команды
+  no_permission: "У вас нет прав!"
+  reload_usage: "§cИспользование:\n§7/rsm reload §f- Перезагрузить конфиги\n§7/rsm setsize <размер> [jump=значение] [step=значение] [damage=значение] [health=значение] §f- Установить размер моба"
+  command_only_player: "§cЭта команда может быть выполнена только игроком"
+
+  # Команда setsize
+  setsize_usage: "§cИспользование: /rsm setsize <размер> [jump=значение] [step=значение] [damage=значение] [health=значение]"
+  setsize_no_egg: "§cВозьмите яйцо призыва в руку!"
+  setsize_not_egg: "§cПредмет в руке не является яйцом призыва!"
+  setsize_cant_detect: "§cНе удалось определить тип моба из яйца!"
+  setsize_invalid_number: "§cРазмер должен быть числом!"
+  setsize_invalid_range: "§cРазмер должен быть от 0.1 до 10.0!"
+  setsize_invalid_param: "§cНеверное значение для параметра %s: %s"
+  setsize_success: "§aУстановлен размер §e%.2f §aдля моба §e%s§a!"
+  setsize_jump_set: "§7Высота прыжка: §e%.2f"
+  setsize_step_set: "§7Высота шага: §e%.2f"
+  setsize_damage_set: "§7Урон: §e%.2f"
+  setsize_health_set: "§7Макс. здоровье: §e%.2f"
+  setsize_reload_hint: "§7Настройки применены! Новые мобы будут спавниться с этими параметрами."
+
+en:
+  # Plugin messages
+  plugin_enabled: "RealisticSizeMobs enabled"
+  plugin_disabled: "RealisticSizeMobs disabled"
+  config_reloaded: "Configs reloaded!"
+  mobs_loaded: "Loaded settings for %d mobs"
+
+  # Debug messages
+  debug_log_init: "Logging system initialized, debug mode: %s"
+  debug_log_reload: "Logging settings reloaded, debug mode: %s"
+  debug_default_settings: "Loaded default settings: %s"
+  debug_mob_settings: "Loaded settings for mob %s: %s"
+  debug_mob_spawn: "Spawn %s → scale=%.2f, jump=%.2f, step=%.2f, damage=%.2f, health=%.2f"
+  debug_set_attribute: "Set attribute %s for %s = %.2f"
+  debug_attribute_null: "Attribute %s for %s is null"
+
+  # Config warnings and errors
+  warning_mobs_section: "Section 'mobs' not found in config.yml"
+  warning_unknown_mob: "Unknown mob type in config: %s"
+  warning_invalid_scale: "Invalid scale value for %s: %s"
+  warning_invalid_jump: "Invalid jump_height value for %s: %s"
+  warning_invalid_step: "Invalid step_height value for %s: %s"
+  warning_invalid_damage: "Invalid damage value for %s: %s"
+  warning_invalid_health: "Invalid max_health value for %s: %s"
+
+  # Attribute errors
+  error_scale: "Failed to set scale for %s: %s"
+  error_jump: "Failed to set jump_height for %s: %s"
+  error_step: "Failed to set step_height for %s: %s"
+  error_damage: "Failed to set damage for %s: %s"
+  error_health: "Failed to set max_health for %s: %s"
+  error_set_attribute: "Failed to set attribute %s for %s: %s"
+  error_attribute_not_found: "Attribute %s not found in this server version"
+  error_attribute_null: "Attribute %s for %s returned null"
+
+  # Commands
+  no_permission: "You don't have permission!"
+  reload_usage: "§cUsage:\n§7/rsm reload §f- Reload configs\n§7/rsm setsize <size> [jump=value] [step=value] [damage=value] [health=value] §f- Set mob size"
+  command_only_player: "§cThis command can only be executed by a player"
+
+  # Setsize command
+  setsize_usage: "§cUsage: /rsm setsize <size> [jump=value] [step=value] [damage=value] [health=value]"
+  setsize_no_egg: "§cHold a spawn egg in your hand!"
+  setsize_not_egg: "§cThe item in your hand is not a spawn egg!"
+  setsize_cant_detect: "§cFailed to detect mob type from egg!"
+  setsize_invalid_number: "§cSize must be a number!"
+  setsize_invalid_range: "§cSize must be between 0.1 and 10.0!"
+  setsize_invalid_param: "§cInvalid value for parameter %s: %s"
+  setsize_success: "§aSet size §e%.2f §afor mob §e%s§a!"
+  setsize_jump_set: "§7Jump height: §e%.2f"
+  setsize_step_set: "§7Step height: §e%.2f"
+  setsize_damage_set: "§7Damage: §e%.2f"
+  setsize_health_set: "§7Max health: §e%.2f"
+  setsize_reload_hint: "§7Settings applied! New mobs will spawn with these parameters."
+
+de:
+  # Plugin-Nachrichten
+  plugin_enabled: "RealisticSizeMobs aktiviert"
+  plugin_disabled: "RealisticSizeMobs deaktiviert"
+  config_reloaded: "Konfigurationen neu geladen!"
+  mobs_loaded: "Einstellungen für %d Mobs geladen"
+
+  # Debug-Nachrichten
+  debug_log_init: "Logging-System initialisiert, Debug-Modus: %s"
+  debug_log_reload: "Logging-Einstellungen neu geladen, Debug-Modus: %s"
+  debug_default_settings: "Standardeinstellungen geladen: %s"
+  debug_mob_settings: "Einstellungen für Mob %s geladen: %s"
+  debug_mob_spawn: "Spawn %s → Größe=%.2f, Sprung=%.2f, Schritt=%.2f, Schaden=%.2f, HP=%.2f"
+  debug_set_attribute: "Attribut %s für %s gesetzt = %.2f"
+  debug_attribute_null: "Attribut %s für %s ist null"
+
+  # Konfigurations-Warnungen und Fehler
+  warning_mobs_section: "Abschnitt 'mobs' nicht in config.yml gefunden"
+  warning_unknown_mob: "Unbekannter Mob-Typ in der Konfiguration: %s"
+  warning_invalid_scale: "Ungültiger scale-Wert für %s: %s"
+  warning_invalid_jump: "Ungültiger jump_height-Wert für %s: %s"
+  warning_invalid_step: "Ungültiger step_height-Wert für %s: %s"
+  warning_invalid_damage: "Ungültiger damage-Wert für %s: %s"
+  warning_invalid_health: "Ungültiger max_health-Wert für %s: %s"
+
+  # Attribut-Fehler
+  error_scale: "Konnte scale für %s nicht setzen: %s"
+  error_jump: "Konnte jump_height für %s nicht setzen: %s"
+  error_step: "Konnte step_height für %s nicht setzen: %s"
+  error_damage: "Konnte damage für %s nicht setzen: %s"
+  error_health: "Konnte max_health für %s nicht setzen: %s"
+  error_set_attribute: "Konnte Attribut %s für %s nicht setzen: %s"
+  error_attribute_not_found: "Attribut %s in dieser Server-Version nicht gefunden"
+  error_attribute_null: "Attribut %s für %s gab null zurück"
+
+  # Befehle
+  no_permission: "Sie haben keine Berechtigung!"
+  reload_usage: "§cVerwendung:\n§7/rsm reload §f- Konfigurationen neu laden\n§7/rsm setsize <Größe> [jump=Wert] [step=Wert] [damage=Wert] [health=Wert] §f- Mob-Größe festlegen"
+  command_only_player: "§cDieser Befehl kann nur von einem Spieler ausgeführt werden"
+
+  # Setsize-Befehl
+  setsize_usage: "§cVerwendung: /rsm setsize <Größe> [jump=Wert] [step=Wert] [damage=Wert] [health=Wert]"
+  setsize_no_egg: "§cNehmen Sie ein Spawn-Ei in die Hand!"
+  setsize_not_egg: "§cDer Gegenstand in Ihrer Hand ist kein Spawn-Ei!"
+  setsize_cant_detect: "§cMob-Typ aus dem Ei konnte nicht erkannt werden!"
+  setsize_invalid_number: "§cGröße muss eine Zahl sein!"
+  setsize_invalid_range: "§cGröße muss zwischen 0.1 und 10.0 liegen!"
+  setsize_invalid_param: "§cUngültiger Wert für Parameter %s: %s"
+  setsize_success: "§aGröße §e%.2f §afür Mob §e%s§a festgelegt!"
+  setsize_jump_set: "§7Sprunghöhe: §e%.2f"
+  setsize_step_set: "§7Schritthöhe: §e%.2f"
+  setsize_damage_set: "§7Schaden: §e%.2f"
+  setsize_health_set: "§7Maximale Gesundheit: §e%.2f"
+  setsize_reload_hint: "§7Einstellungen übernommen! Neue Mobs werden mit diesen Parametern spawnen."

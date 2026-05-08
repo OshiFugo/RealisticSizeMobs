@@ -1,0 +1,488 @@
+#   ██████╗ ███████╗███╗   ███╗");
+#   ██╔══██╗██╔════╝████╗ ████║");
+#   ██████╔╝███████╗██╔████╔██║");
+#   ██╔══██╗╚════██║██║╚██╔╝██║");
+#   ██║  ██║███████║██║ ╚═╝ ██║");
+#   ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝");
+# developer: OshiFugo
+
+# Languages ru, en, de
+# Default lang: en
+lang: en
+
+# Debug mode
+# Default debug: false
+debug: false
+
+# Mob Settings
+# If you want to set up all mobs (which are not specified),
+# then ALL are suitable for you. ( NOT RECOMMENDED )
+# If you don't want to specify a value, specify default.
+#
+# ALL:
+#  scale: default
+#  jump_height: default
+#  step_height: default
+#  damage: default
+#  max_health: default
+
+ALL:
+mobs:
+  ALL: {}
+  ALLAY:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ARMADILLO:
+    scale: 0.8
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  AXOLOTL:
+    scale: 0.9
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  BAT:
+    scale: 0.7
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  BEE:
+    scale: 0.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  BLAZE:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  BOGGED:
+    scale: 1.1
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  BREEZE:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  CAMEL:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  CAT:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  CAVE_SPIDER:
+    scale: 0.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  CHICKEN:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  COD:
+    scale: 0.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  COW:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  CREEPER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  DOLPHIN:
+    scale: 3.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  DONKEY:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  DROWNED:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ELDER_GUARDIAN:
+    scale: 3.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ENDERMAN:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ENDERMITE:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  EVOKER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  FOX:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  GHAST:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  FROG:
+    scale: 0.6
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  GLOW_SQUID:
+    scale: 0.7
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  GOAT:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  GUARDIAN:
+    scale: 2.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  HOGLIN:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  HORSE:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  HUSK:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  IRON_GOLEM:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  LLAMA:
+    scale: 1.1
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  MAGMA_CUBE:
+    scale: 1.1
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  MOOSHROOM:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  MULE:
+    scale: 1.45
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  OCELOT:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PANDA:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PARROT:
+    scale: 0.65
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PHANTOM:
+    scale: 0.6
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PIG:
+    scale: 1.25
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PIGLIN:
+    scale: 1.25
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PIGLIN_BRUTE:
+    scale: 1.25
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  PILLAGER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  POLAR_BEAR:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  RABBIT:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SALMON:
+    scale: 0.35
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SHEEP:
+    scale: 1.05
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SHULKER:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SILVERFISH:
+    scale: 0.75
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SKELETON:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SKELETON_HORSE:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SLIME:
+    scale: 0.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SNIFFER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SNOW_GOLEM:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SPIDER:
+    scale: 0.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  SQUID:
+    scale: 0.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  STRAY:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  STRIDER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  TADPOLE:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  TRADER_LLAMA:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  TROPICAL_FISH:
+    scale: 0.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  TURTLE:
+    scale: 0.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  VEX:
+    scale: 0.7
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  VILLAGER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  VINDICATOR:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  WANDERING_TRADER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  WARDEN:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  WITCH:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  WITHER_SKELETON:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  WOLF:
+    scale: 1.3
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ZOGLIN:
+    scale: 1.5
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ZOMBIE:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ZOMBIE_HORSE:
+    scale: 1.15
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ZOMBIE_VILLAGER:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+  ZOMBIFIED_PIGLIN:
+    scale: 1.0
+    jump_height: default
+    step_height: default
+    damage: default
+    max_health: default
+
